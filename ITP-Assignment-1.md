@@ -1,0 +1,17 @@
+## Reminders
+
+1. Review [Module 00](https://github.com/nature-of-code/noc-syllabus-modules/tree/main/module00-intro).
+1. Add a question below!
+1. Post your link by Wednesday night, Jan 29
+
+### Questions
+
+* add questions here!
+
+### [Assignment Instructions](https://github.com/nature-of-code/noc-syllabus-modules/tree/main/module00-intro#assignment)
+
+### Post your work
+
+_(Please note this page is publicly viewable. You are welcome to post under a pseudonym and/or password protect your published assignment. Here is some [helpful information on privacy options for an NYU blog](https://nyu.service-now.com/sp?id=kb_article&sysparm_article=KB0012245&sys_kb_id=b2ddc9da004aa1002a5d036a271e5f70&spa=1). Finally, if you prefer not to post your assignment at all here, you may email the submission.)_
+
+* Your Name - [Assignment Title](url)
