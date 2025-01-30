@@ -23,4 +23,5 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Sai Ram Ved Vijapurapu - [Assignment 1](https://itp-tracker.notion.site/Week-01-18bd7eb4971b80478763f0eff2e92037?pvs=4)
 * DJ Kim - [Assignment 1](https://fl4me.notion.site/Assignment-1-1845f3e6c8b880c9be9de9646c57415a?pvs=4)
 * Ege Tezcan - [Assignment 1](https://cloudy-pet-4f7.notion.site/Week-0-Random-WalK-18b23ea5175880cbb36fc3e46e900fcf?pvs=4)
+* Jessie Zhai - [Assignment 1](https://jessiezhai-itp.cargo.site/noc-week-1)
 
