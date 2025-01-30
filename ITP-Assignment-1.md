@@ -17,3 +17,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Your Name - [Assignment Title](url)
 * Luna Chen - [randomWalker](https://editor.p5js.org/LunaChen/sketches/sZYEkZO0N)
 * Yihua Li(Cory) - [randomWalker](https://corylinyu.notion.site/exercise-01-18ae9388c38f80f883b0f78f6f8201fc?pvs=4)
+* Marcus Song - [Assignment 1](https://marclous.github.io/posts/Assignment1/)
