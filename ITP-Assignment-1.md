@@ -24,4 +24,5 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * DJ Kim - [Assignment 1](https://fl4me.notion.site/Assignment-1-1845f3e6c8b880c9be9de9646c57415a?pvs=4)
 * Ege Tezcan - [Assignment 1](https://cloudy-pet-4f7.notion.site/Week-0-Random-WalK-18b23ea5175880cbb36fc3e46e900fcf?pvs=4)
 * Jessie Zhai - [Assignment 1](https://jessiezhai-itp.cargo.site/noc-week-1)
+* Shun Huang - [Assignment 1](https://vagabond-taker-69c.notion.site/NOC-S25-Week-1-random-walker-18bf5cf5797a8051ad22e0b3175f4342?pvs=4)
 
