@@ -18,4 +18,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Luna Chen - [randomWalker](https://editor.p5js.org/LunaChen/sketches/sZYEkZO0N)
 * Yihua Li(Cory) - [randomWalker](https://corylinyu.notion.site/exercise-01-18ae9388c38f80f883b0f78f6f8201fc?pvs=4)
 * Marcus Song - [Assignment 1](https://marclous.github.io/posts/Assignment1/)
-* Seun Elemo - [1 - Random Walker](https://fluff-saturnalia-4b2.notion.site/0-Random-Walkers-Assignment-18b6783215b280058486e9d9e15e61ba?pvs=4))
+* Seun Elemo - [Assignment 1 - Random Walker](https://fluff-saturnalia-4b2.notion.site/0-Random-Walkers-Assignment-18b6783215b280058486e9d9e15e61ba?pvs=4)
