@@ -26,4 +26,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Jessie Zhai - [Assignment 1](https://jessiezhai-itp.cargo.site/noc-week-1)
 * Shun Huang - [Assignment 1](https://vagabond-taker-69c.notion.site/NOC-S25-Week-1-random-walker-18bf5cf5797a8051ad22e0b3175f4342?pvs=4)
 * Jack B. Du - [Variation 1](https://www.instagram.com/p/DFZj0vcuX0-/), [Variation 2](https://www.instagram.com/p/DFcIGe-xZjq/)
-
+* Yuris Luo - [Assignment 1](https://vivid-cosmonaut-841.notion.site/Week-1-random-walker-18b0ed43a0e880db8c62d079f7444a2b?pvs=4)
