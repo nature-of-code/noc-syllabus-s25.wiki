@@ -15,7 +15,7 @@
 _(Please note this page is publicly viewable. You are welcome to post under a pseudonym and/or password protect your published assignment. Here is some [helpful information on privacy options for an NYU blog](https://nyu.service-now.com/sp?id=kb_article&sysparm_article=KB0012245&sys_kb_id=b2ddc9da004aa1002a5d036a271e5f70&spa=1). Finally, if you prefer not to post your assignment at all here, you may email the submission.)_
 
 * Your Name - [Assignment Title](url)
-* Luna Chen - [randomWalker](https://editor.p5js.org/LunaChen/sketches/sZYEkZO0N)
+* Luna Chen - [randomWalker](https://lunachen-itp-nyu.notion.site/NOC-week1-Random-Walker-18a71a8a396f808e9313dc3c5166e37e)
 * Yihua Li(Cory) - [randomWalker](https://corylinyu.notion.site/exercise-01-18ae9388c38f80f883b0f78f6f8201fc?pvs=4)
 * Marcus Song - [Assignment 1](https://marclous.github.io/posts/Assignment1/)
 * Seun Elemo - [Assignment 1 - Random Walker](https://fluff-saturnalia-4b2.notion.site/0-Random-Walkers-Assignment-18b6783215b280058486e9d9e15e61ba?pvs=4)
