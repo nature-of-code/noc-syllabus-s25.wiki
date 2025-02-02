@@ -25,6 +25,6 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Ege Tezcan - [Assignment 1](https://cloudy-pet-4f7.notion.site/Week-0-Random-WalK-18b23ea5175880cbb36fc3e46e900fcf?pvs=4)
 * Jessie Zhai - [Assignment 1](https://jessiezhai-itp.cargo.site/noc-week-1)
 * Shun Huang - [Assignment 1](https://vagabond-taker-69c.notion.site/NOC-S25-Week-1-random-walker-18bf5cf5797a8051ad22e0b3175f4342?pvs=4)
-* Jack B. Du - [Variation 1](https://www.instagram.com/p/DFZj0vcuX0-/), [Variation 2](https://www.instagram.com/p/DFcIGe-xZjq/)
+* Jack B. Du - [Brushstroke](https://jackbdu.com/nature-of-code-experiments/#experiment-01-brushstroke)
 * Yuris Luo - [Assignment 1](https://vivid-cosmonaut-841.notion.site/Week-1-random-walker-18b0ed43a0e880db8c62d079f7444a2b?pvs=4)
 * Amy Liu - [Assignment 1](https://meowing-chef-843.notion.site/Random-Walker-186fc717e3aa80848e9bf16200b5021e?pvs=4)
