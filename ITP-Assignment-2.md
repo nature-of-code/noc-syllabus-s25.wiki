@@ -1,15 +1,12 @@
 ## Reminders
 
-1. Review [Module 01](https://github.com/nature-of-code/noc-syllabus-modules/tree/main/module01-vectors).
+1. Review [Module 01](https://github.com/nature-of-code/noc-syllabus-modules/tree/main/module01-vectors) and the [assignment prompt](https://github.com/nature-of-code/noc-syllabus-modules/tree/main/module01-vectors#assignment).
 1. Add a question below!
+2. If possible, post your assignment by Wednesday night, Feb 5
 
 ### Questions
 
 * add questions here!
-
-### [Assignment Instructions](https://github.com/nature-of-code/noc-syllabus-modules/tree/main/module01-vectors#assignment)
-
-If possible, post your link by Wednesday night, Feb 5
 
 ### Post your work
 
