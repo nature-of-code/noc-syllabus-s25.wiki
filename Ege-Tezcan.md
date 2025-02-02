@@ -1,1 +1,0 @@
-https://cloudy-pet-4f7.notion.site/Week-0-Random-WalK-18b23ea5175880cbb36fc3e46e900fcf?pvs=4
