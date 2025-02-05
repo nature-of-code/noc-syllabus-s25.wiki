@@ -20,7 +20,7 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Marcus Song - [Assignment 1](https://marclous.github.io/posts/Assignment1/)
 * Seun Elemo - [Assignment 1 - Random Walker](https://fluff-saturnalia-4b2.notion.site/0-Random-Walkers-Assignment-18b6783215b280058486e9d9e15e61ba?pvs=4)
 * Yifan Chen - [Assignment 1](https://www.notion.so/Week-1-18b45850b51e80dab0cef7b4bc54e57d?pvs=4)
-* Sai Ram Ved Vijapurapu - [Assignment 1](https://itp-tracker.notion.site/Week-01-18bd7eb4971b80478763f0eff2e92037?pvs=4)
+* Sai Ram Ved Vijapurapu - [Accelerating array of random walkers](https://itp-tracker.notion.site/Week-01-18bd7eb4971b80478763f0eff2e92037?pvs=4)
 * DJ Kim - [Assignment 1](https://fl4me.notion.site/Assignment-1-1845f3e6c8b880c9be9de9646c57415a?pvs=4)
 * Ege Tezcan - [Assignment 1](https://cloudy-pet-4f7.notion.site/Week-0-Random-WalK-18b23ea5175880cbb36fc3e46e900fcf?pvs=4)
 * Jessie Zhai - [Assignment 1](https://jessiezhai-itp.cargo.site/noc-week-1)
