@@ -16,3 +16,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Jinyuan Xu - [Thunder](https://www.notion.so/Thunder-Jinyuan-s-Assignment-2-190f52c2cf6b800fa48ad16159e3737c?pvs=4)
 * Chloe Yan - [Week 2](https://boundless-ixora-7a2.notion.site/Week-2-18b7791134c580e7a050c0c335f0783b?pvs=4)
 * Marcus Song - [Assignment 2](https://marclous.github.io/posts/Assignment2/)
+* Sai Ram Ved Vijapurapu - [Coin patterns? through Random Walk and Vectors](https://itp-tracker.notion.site/Week-02-191d7eb4971b80abb411f48ec07b685c?pvs=4)
