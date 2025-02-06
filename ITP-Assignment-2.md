@@ -26,3 +26,5 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * DJ - [Laser-Sound-Emitter](https://fl4me.notion.site/Assignment-2-1925f3e6c8b88073a6a5ca28e564823d?pvs=4)
 * Bairui Su - [Implement A JavaScript library for manipulating Euclidean vector](https://www.notion.so/Charming-Vector-1928ad8589b68081bef6cb5a29c3b005)
 * Yuris Luo - [week 2 vectors](https://vivid-cosmonaut-841.notion.site/Week-2-Vector-1920ed43a0e8803f8ad0e37f0df45e4a?pvs=4)
+* Amy Liu - [Fish In Zone](https://meowing-chef-843.notion.site/Vector-190fc717e3aa809d8e20dafd34ada5a7)
+
