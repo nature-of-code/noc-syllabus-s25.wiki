@@ -18,3 +18,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Marcus Song - [Assignment 2](https://marclous.github.io/posts/Assignment2/)
 * Sai Ram Ved Vijapurapu - [Coin patterns? through Random Walk and Vectors](https://itp-tracker.notion.site/Week-02-191d7eb4971b80abb411f48ec07b685c?pvs=4)
 * Jessie Zhai - [Flying pinchable flowers!](https://jessiezhai-itp.cargo.site/noc-week-2)
+* Seun Elemo [Drop & Flip it](https://www.notion.so/1-Vectors-1926783215b280e2b2c8d318a4da6df2)
