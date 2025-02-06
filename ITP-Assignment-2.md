@@ -21,3 +21,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Seun Elemo [Drop & Flip it](https://www.notion.so/1-Vectors-1926783215b280e2b2c8d318a4da6df2)
 * Jack B. Du [Pipes](https://jackbdu.com/nature-of-code-experiments/#experiment-02-pipes)
 * Cory - [The fish pond](https://editor.p5js.org/yl11194/sketches/ZIYVWc8u_ )
+* Shun - [Bug movement simulation](https://vagabond-taker-69c.notion.site/NOC-Week2-18bf5cf5797a80beaff6d0b38a2d4364?pvs=4)
