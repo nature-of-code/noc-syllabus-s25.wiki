@@ -24,5 +24,5 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Shun - [Bug movement simulation](https://vagabond-taker-69c.notion.site/NOC-Week2-18bf5cf5797a80beaff6d0b38a2d4364?pvs=4)
 * Yifan - [week 2 vectors, base on last week's random walk](https://jet-silver-e86.notion.site/Week-2-Vector-19245850b51e80688228c76c9ff3c240?pvs=4)
 * DJ - [Laser-Sound-Emitter](https://fl4me.notion.site/Assignment-2-1925f3e6c8b88073a6a5ca28e564823d?pvs=4)
-* Bairui Su - [Implement JavaScript library for manipulating Euclidean vector](https://www.notion.so/Charming-Vector-1928ad8589b68081bef6cb5a29c3b005)
+* Bairui Su - [Implement A JavaScript library for manipulating Euclidean vector](https://www.notion.so/Charming-Vector-1928ad8589b68081bef6cb5a29c3b005)
 * Yuris Luo - [week 2 vectors](https://vivid-cosmonaut-841.notion.site/Week-2-Vector-1920ed43a0e8803f8ad0e37f0df45e4a?pvs=4)
