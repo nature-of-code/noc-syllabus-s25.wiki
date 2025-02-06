@@ -22,3 +22,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Jack B. Du [Pipes](https://jackbdu.com/nature-of-code-experiments/#experiment-02-pipes)
 * Cory - [The fish pond](https://editor.p5js.org/yl11194/sketches/ZIYVWc8u_ )
 * Shun - [Bug movement simulation](https://vagabond-taker-69c.notion.site/NOC-Week2-18bf5cf5797a80beaff6d0b38a2d4364?pvs=4)
+* Yifan - [week 2 vectors, base on last week's random walk](https://jet-silver-e86.notion.site/Week-2-Vector-19245850b51e80688228c76c9ff3c240?pvs=4)
