@@ -18,3 +18,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Seun Elemo - [May the Force Be With You](https://fluff-saturnalia-4b2.notion.site/2-Force-1996783215b280c9b80dd7eb09731836?pvs=4)
 * Sai Ram Ved Vijapurapu - [Bodies Attract](https://itp-tracker.notion.site/Week-03-199d7eb4971b80dd8624ddf42d281b5b?pvs=4)
 * Bairui Su - [Simple Many-Body Force Simulation](https://spangle-clutch-0a2.notion.site/Simple-Many-Body-Simulation-1998ad8589b68055bd5ff86c52f6c98d)
+* Jessie Zhai - [Solar System Weee!](https://spangle-clutch-0a2.notion.site/Simple-Many-Body-Simulation-1998ad8589b68055bd5ff86c52f6c98d)
