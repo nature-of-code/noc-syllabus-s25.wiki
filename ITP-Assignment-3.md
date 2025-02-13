@@ -21,3 +21,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Jessie Zhai - [Solar System Weee!](https://jessiezhai-itp.cargo.site/noc-week-3)
 * Cory - [three-body test](https://editor.p5js.org/yl11194/sketches/FiLySHM6a)
 * DJ - [FluidSim](https://fl4me.notion.site/Force-1995f3e6c8b8809290a1e052580e1985?pvs=4)
+* Yuris Luo - [Magnate](https://vivid-cosmonaut-841.notion.site/Week-3-Magnate-1990ed43a0e88035aec7f8e2bcc1ff80?pvs=4)
