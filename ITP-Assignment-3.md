@@ -17,3 +17,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Jinyuan Xu - [Mondrian met Balatro?](https://www.notion.so/Mondrian-Balatro-Assignment-3-198f52c2cf6b805097defc10de849de9?pvs=4)
 * Seun Elemo - [May the Force Be With You](https://fluff-saturnalia-4b2.notion.site/2-Force-1996783215b280c9b80dd7eb09731836?pvs=4)
 * Sai Ram Ved Vijapurapu - [Bodies Attract](https://itp-tracker.notion.site/Week-03-199d7eb4971b80dd8624ddf42d281b5b?pvs=4)
+* Bairui Su - [Simple Many-Body Simulation](https://spangle-clutch-0a2.notion.site/Simple-Many-Body-Simulation-1998ad8589b68055bd5ff86c52f6c98d)
