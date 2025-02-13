@@ -19,3 +19,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Sai Ram Ved Vijapurapu - [Bodies Attract](https://itp-tracker.notion.site/Week-03-199d7eb4971b80dd8624ddf42d281b5b?pvs=4)
 * Bairui Su - [Simple Many-Body Force Simulation](https://spangle-clutch-0a2.notion.site/Simple-Many-Body-Simulation-1998ad8589b68055bd5ff86c52f6c98d)
 * Jessie Zhai - [Solar System Weee!](https://jessiezhai-itp.cargo.site/noc-week-3)
+* Cory - [three-body test](https://editor.p5js.org/yl11194/sketches/FiLySHM6a)
