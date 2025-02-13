@@ -22,3 +22,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Cory - [three-body test](https://editor.p5js.org/yl11194/sketches/FiLySHM6a)
 * DJ - [FluidSim](https://fl4me.notion.site/Force-1995f3e6c8b8809290a1e052580e1985?pvs=4)
 * Yuris Luo - [Magnate](https://vivid-cosmonaut-841.notion.site/Week-3-Magnate-1990ed43a0e88035aec7f8e2bcc1ff80?pvs=4)
+* Amy Liu - [Attractions](https://meowing-chef-843.notion.site/Force-190fc717e3aa804db23fdff31df6277f)
