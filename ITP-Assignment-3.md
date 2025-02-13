@@ -14,3 +14,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 
 * Your Name - [Assignment Title](url)
 * Jack B. Du - [Windows](https://jackbdu.com/nature-of-code-experiments/#experiment-03-windows)
+* Jinyuan Xu - [Mondrian met Balatro?](https://www.notion.so/Mondrian-Balatro-Assignment-3-198f52c2cf6b805097defc10de849de9?pvs=4)
