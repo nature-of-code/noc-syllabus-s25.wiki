@@ -10,3 +10,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 
 * Your Name - [Assignment Title](url)
 * Jack B. Du - [Spring](https://jackbdu.com/nature-of-code-experiments/#experiment-04-spring)
+* Jinyuan Xu - [DP Wave](https://www.notion.so/DP-Wave-Assignment-4-19ff52c2cf6b80d692e6eac8729cbe1c?pvs=4)
