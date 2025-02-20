@@ -22,3 +22,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
   - [Circular Beesandbombs](https://spangle-clutch-0a2.notion.site/Beesandbombs-1a08ad8589b680b3bad8c3185bad5c98?pvs=74) ([code](https://observablehq.com/d/7a0c4a879c8b8c0a))
   - [Progressively Draw Fourier Series](https://www.notion.so/Fourier-Series-1a08ad8589b68075b519ef77bf50cd9a) ([code](https://observablehq.com/d/00191cd721c1d511))
 * Cory - [DFT Spiral](https://editor.p5js.org/yl11194/sketches/aLOLmJgpx)
+* Yuris - [Week 4](https://vivid-cosmonaut-841.notion.site/Week-4-1a00ed43a0e880e7af0ddb82f5518cc8?pvs=4)
