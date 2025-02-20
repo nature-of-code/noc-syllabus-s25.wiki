@@ -16,3 +16,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Shun Huang - [oscillation animation](https://vagabond-taker-69c.notion.site/NOC-Week-5-1a0f5cf5797a80d8ab22cfb1733d7651?pvs=4)
 * Sai Ram Ved Vijapurapu - [tangential motion](https://itp-tracker.notion.site/Week-04-1a0d7eb4971b80fabe64e07b5c23a6b0?pvs=4)
 * Ege Tezcan | [The Vortex](https://cloudy-pet-4f7.notion.site/Week-3-Oscillation-1a023ea5175880fbb55de2c29c4da960?pvs=4)
+* DJ Kim - [Asteroids & Boids](https://fl4me.notion.site/Asteroids-Boids-19f5f3e6c8b8804688abeb296454270e?pvs=4)
