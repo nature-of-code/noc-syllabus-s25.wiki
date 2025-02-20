@@ -13,3 +13,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Jinyuan Xu - [DP Wave](https://www.notion.so/DP-Wave-Assignment-4-19ff52c2cf6b80d692e6eac8729cbe1c?pvs=4)
 * Jessie Zhai - [Save Ege](https://jessiezhai-itp.cargo.site/noc-week-4)
 * Luna Chen - [musicSinWave](https://lunachen-itp-nyu.notion.site/NOC-sin-cos-1a071a8a396f80639fc8ccba953558f0?pvs=74)
+* Shun Huang - [oscillation animation](https://vagabond-taker-69c.notion.site/NOC-Week-5-1a0f5cf5797a80d8ab22cfb1733d7651?pvs=4)
