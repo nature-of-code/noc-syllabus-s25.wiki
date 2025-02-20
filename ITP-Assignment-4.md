@@ -9,7 +9,7 @@
 _(Please note this page is publicly viewable. You are welcome to post under a pseudonym and/or password protect your published assignment. Here is some [helpful information on privacy options for an NYU blog](https://nyu.service-now.com/sp?id=kb_article&sysparm_article=KB0012245&sys_kb_id=b2ddc9da004aa1002a5d036a271e5f70&spa=1). Finally, if you prefer not to post your assignment at all here, you may email the submission.)_
 
 * Your Name - [Assignment Title](url)
-* Jack B. Du - [Spring](https://jackbdu.com/nature-of-code-experiments/#experiment-04-spring), [Experimental Papercut Designs](https://www.instagram.com/p/DGR3X2HsMKz/)
+* Jack B. Du - [Spring](https://jackbdu.com/nature-of-code-experiments/#experiment-04-spring), [Experimental Papercut Designs](https://www.instagram.com/p/DGR3X2HsMKz/) [ [Code](https://editor.p5js.org/jackbdu/sketches/Lj63D5WS-) ]
 * Jinyuan Xu - [DP Wave](https://www.notion.so/DP-Wave-Assignment-4-19ff52c2cf6b80d692e6eac8729cbe1c?pvs=4)
 * Jessie Zhai - [Save Ege](https://jessiezhai-itp.cargo.site/noc-week-4)
 * Luna Chen - [musicSinWave](https://lunachen-itp-nyu.notion.site/NOC-sin-cos-1a071a8a396f80639fc8ccba953558f0?pvs=74)
