@@ -23,3 +23,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
   - [Progressively Draw Fourier Series](https://www.notion.so/Fourier-Series-1a08ad8589b68075b519ef77bf50cd9a) ([code](https://observablehq.com/d/00191cd721c1d511))
 * Cory - [DFT Spiral](https://editor.p5js.org/yl11194/sketches/aLOLmJgpx)
 * Yuris - [Week 4](https://vivid-cosmonaut-841.notion.site/Week-4-1a00ed43a0e880e7af0ddb82f5518cc8?pvs=4)
+* Chloe - [Week 4](https://boundless-ixora-7a2.notion.site/Week-4-1997791134c5807fb8d3e0ae4db3d8ad?pvs=4)
