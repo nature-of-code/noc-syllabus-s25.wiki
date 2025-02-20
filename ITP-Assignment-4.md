@@ -21,3 +21,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
   - [Zoomale Papercut & Rose Table](https://spangle-clutch-0a2.notion.site/Papercut-Rose-1a08ad8589b6800e8ac0de466b5d9700?pvs=74) ([code1](https://observablehq.com/d/370b3cdb1c5384e9), [code2](https://observablehq.com/d/3d0653ed76f29468), [code3](https://observablehq.com/d/b0fd048fb3a6840a))
   - [Circular Beesandbombs](https://spangle-clutch-0a2.notion.site/Beesandbombs-1a08ad8589b680b3bad8c3185bad5c98?pvs=74) ([code](https://observablehq.com/d/7a0c4a879c8b8c0a))
   - [Progressively Draw Fourier Series](https://www.notion.so/Fourier-Series-1a08ad8589b68075b519ef77bf50cd9a) ([code](https://observablehq.com/d/00191cd721c1d511))
+* Cory - [DFT Spiral](https://editor.p5js.org/yl11194/sketches/aLOLmJgpx)
