@@ -28,3 +28,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Jack B. Du - [Brushstroke](https://jackbdu.com/nature-of-code-experiments/#experiment-01-brushstroke)
 * Yuris Luo - [Assignment 1](https://vivid-cosmonaut-841.notion.site/Week-1-random-walker-18b0ed43a0e880db8c62d079f7444a2b?pvs=4)
 * Amy Liu - [Assignment 1](https://meowing-chef-843.notion.site/Random-Walker-186fc717e3aa80848e9bf16200b5021e?pvs=4)
+* Jinyuan Xu - [RGB Walker](https://www.notion.so/RGB-Walker-Assignment-1-1a5f52c2cf6b80a69190c37aa44ccf23?pvs=4)
