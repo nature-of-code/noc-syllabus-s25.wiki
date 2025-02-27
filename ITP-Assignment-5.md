@@ -14,3 +14,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Chloe - [Week5](https://boundless-ixora-7a2.notion.site/Week-5-1a07791134c58091823ce5b625c14ab2?pvs=4)
 * Yuris - [BlueBerryJam](https://vivid-cosmonaut-841.notion.site/Week-5-1a70ed43a0e880faacbff28b4bcbe63b?pvs=4)
 * Shun- [sparkler](https://shun-itp-blog.notion.site/NOC-Week-5-Particle-1a0f5cf5797a802f88c8c147fb7b2db6?pvs=4)
+* Seun - [Spiral](https://www.notion.so/4-Particles-1a76783215b280b9ae04d33c24f3c46b)
