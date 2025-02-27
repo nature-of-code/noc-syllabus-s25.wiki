@@ -16,5 +16,5 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Shun- [sparkler](https://shun-itp-blog.notion.site/NOC-Week-5-Particle-1a0f5cf5797a802f88c8c147fb7b2db6?pvs=4)
 * Seun - [Spiral](https://www.notion.so/4-Particles-1a76783215b280b9ae04d33c24f3c46b)
 * Sai Ram Ved Vijapurapu - [Birbs!](https://www.notion.so/itp-tracker/Week-05-1a7d7eb4971b80f2a908cef3089dde49)
-* Jack B. Du - [Particles](https://github.com/jackbdu/nature-of-code-experiments?tab=readme-ov-file#experiment-05-particles)
+* Jack B. Du - [Particles](https://jackbdu.com/nature-of-code-experiments/#experiment-05-particles)
 * DJ Kim - [Neon Forces](https://fl4me.notion.site/Particles-1a75f3e6c8b880e5adc2ecfcb1225873?pvs=4)
