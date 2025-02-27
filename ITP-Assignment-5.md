@@ -10,3 +10,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 
 * Your Name - [Assignment Title](url)
 * Luna Chen - [Dandelion](https://lunachen-itp-nyu.notion.site/NOC-Particles-1a671a8a396f80229737c8468184673d?pvs=74)
+* Jinyuan Xu - [Dimension Avulsion](https://www.notion.so/Dimension-Avulsion-Assignment-5-1a6f52c2cf6b808dbf37cbcf82c58b83?pvs=4)
