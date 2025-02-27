@@ -12,3 +12,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Luna Chen - [Dandelion](https://lunachen-itp-nyu.notion.site/NOC-Particles-1a671a8a396f80229737c8468184673d?pvs=74)
 * Jinyuan Xu - [Dimension Avulsion](https://www.notion.so/Dimension-Avulsion-Assignment-5-1a6f52c2cf6b808dbf37cbcf82c58b83?pvs=4)
 * Chloe - [Week5](https://boundless-ixora-7a2.notion.site/Week-5-1a07791134c58091823ce5b625c14ab2?pvs=4)
+* Yuris - [BlueBerryJam](https://vivid-cosmonaut-841.notion.site/Week-5-1a70ed43a0e880faacbff28b4bcbe63b?pvs=4)
