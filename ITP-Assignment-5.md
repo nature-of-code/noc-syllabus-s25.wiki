@@ -18,3 +18,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Jack B. Du - [Particles](https://jackbdu.com/nature-of-code-experiments/#experiment-05-particles)
 * DJ Kim - [Neon Forces](https://fl4me.notion.site/Particles-1a75f3e6c8b880e5adc2ecfcb1225873?pvs=4)
 * yifan - [starry nights](https://jet-silver-e86.notion.site/Week-5-Particles-1a045850b51e805291a2d94146bcf5e5?pvs=4)
+* Bairui SU - [On Fire](https://observablehq.com/d/4a459bfd02e91520)
