@@ -4,7 +4,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 
 * Name - [Project Title](project url)
 * Cory - [’Close To You’: A Computational Poetry Visualization](https://corylinyu.notion.site/Midterm-Close-To-You-A-Computational-Poetry-Visualization-1b3e9388c38f80f2a4cfde8a20dde3bd?pvs=4)
-* Luna -
+* Luna - [DropYourLeaf](https://lunachen-itp-nyu.notion.site/NOC-midterm-agent-1ae71a8a396f8071b7b0ecb2cca5c32b)
 * Jinyuan -
 * Chloe -
 * Shun -
