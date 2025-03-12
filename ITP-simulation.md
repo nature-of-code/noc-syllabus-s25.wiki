@@ -10,6 +10,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Shun -
 * Seun - 
 * Jessie -
+* BREAK
 * Sai - 
 * Yifan - 
 * DJ -
