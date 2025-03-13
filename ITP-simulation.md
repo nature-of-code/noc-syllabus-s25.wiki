@@ -15,5 +15,5 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Sai - [Fish-folk: visualising fish spawn locations](https://itp-tracker.notion.site/Week-08-1b4d7eb4971b8095ba47e6e935e3770f?pvs=4)
 * Yifan - 
 * DJ - [Asteroid & Boids 2.0](https://fl4me.notion.site/Simulation-1b55f3e6c8b880d9a21cec501850bca4?pvs=4)
-* Bairui -
+* Bairui - [Infinite Landscape](https://spangle-clutch-0a2.notion.site/Infinite-Landscape-1b58ad8589b68076834dc9ba8dfeaab2)
 * Jack -
