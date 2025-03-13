@@ -4,7 +4,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 
 * Name - [Project Title](project url)
 * Cory - [’Close To You’: A Computational Poetry Visualization](https://corylinyu.notion.site/Midterm-Close-To-You-A-Computational-Poetry-Visualization-1b3e9388c38f80f2a4cfde8a20dde3bd?pvs=4)
-* Ege - [Chladni Plates] (https://cloudy-pet-4f7.notion.site/Chladni-Patterns-Plates-1b523ea51758809c875df31d0e0ea7f6?pvs=4)
+* Ege -  [Chladni Plates](https://cloudy-pet-4f7.notion.site/Chladni-Patterns-Plates-1b523ea51758809c875df31d0e0ea7f6?pvs=4)
 * Luna - [DropYourLeaf](https://lunachen-itp-nyu.notion.site/NOC-midterm-agent-1ae71a8a396f8071b7b0ecb2cca5c32b)
 * Jinyuan - [Bardrian](https://www.notion.so/Simulation-Project-Bardrian-by-Jinyuan-1b4f52c2cf6b806b97ded3f5eec7102a?pvs=4)
 * Chloe - [DanceWithMusic](https://boundless-ixora-7a2.notion.site/DanceWithMusic-1b47791134c580c7bd7af55ca46aaeee?pvs=4)
