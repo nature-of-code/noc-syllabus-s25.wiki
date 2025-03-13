@@ -9,7 +9,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Jinyuan - [Bardrian](https://www.notion.so/Simulation-Project-Bardrian-by-Jinyuan-1b4f52c2cf6b806b97ded3f5eec7102a?pvs=4)
 * Chloe - [DanceWithMusic](https://boundless-ixora-7a2.notion.site/DanceWithMusic-1b47791134c580c7bd7af55ca46aaeee?pvs=4)
 * Shun - [path typeface](https://shun-itp-blog.notion.site/noc-simulation?pvs=4)
-* Seun - 
+* Seun - [Colorful Spiral](https://fluff-saturnalia-4b2.notion.site/5-Midterm-1b56783215b280ac931dfa9c80d063cf?pvs=4)
 * BREAK
 * Jessie -
 * Sai - [Fish-folk: visualising fish spawn locations](https://itp-tracker.notion.site/Week-08-1b4d7eb4971b8095ba47e6e935e3770f?pvs=4)
