@@ -11,7 +11,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Shun - [path typeface](https://shun-itp-blog.notion.site/noc-simulation?pvs=4)
 * Seun - [Colorful Spiral](https://fluff-saturnalia-4b2.notion.site/5-Midterm-1b56783215b280ac931dfa9c80d063cf?pvs=4)
 * BREAK
-* Jessie -
+* Jessie - [Webcam Flow](https://jessiezhai-itp.cargo.site/noc-week-7)
 * Sai - [Fish-folk: visualising fish spawn locations](https://itp-tracker.notion.site/Week-08-1b4d7eb4971b8095ba47e6e935e3770f?pvs=4)
 * Yifan - [Underwater](https://jet-silver-e86.notion.site/Week-6-Simulation-Underwater-1b545850b51e80bea12fe9c5d76d9a60?pvs=4)
 * DJ - [Asteroid & Boids 2.0](https://fl4me.notion.site/Simulation-1b55f3e6c8b880d9a21cec501850bca4?pvs=4)
