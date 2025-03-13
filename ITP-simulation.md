@@ -7,7 +7,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Luna - [DropYourLeaf](https://lunachen-itp-nyu.notion.site/NOC-midterm-agent-1ae71a8a396f8071b7b0ecb2cca5c32b)
 * Jinyuan -
 * Chloe -
-* Shun -
+* Shun - [path typeface](https://shun-itp-blog.notion.site/noc-simulation?pvs=4)
 * Seun - 
 * Jessie -
 * BREAK
