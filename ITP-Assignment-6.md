@@ -11,3 +11,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Your Name - [Assignment Title](url)
 * Jack B. Du - [Fractals](https://jackbdu.com/nature-of-code-experiments/#experiment-06-fractals)
 * Sai - [Quark Qaleen](https://itp-tracker.notion.site/Week-09-1c7d7eb4971b8038b9a9fbb4eb6135d6?pvs=4)
+* Jinyuan - [Ripple](https://www.notion.so/Assignment-7-Ripple-1c9f52c2cf6b8080a1a3cc84283b00b6?pvs=4)
