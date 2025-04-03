@@ -15,3 +15,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Bairui SU
   * [Mandelbrot Set Exploration](https://spangle-clutch-0a2.notion.site/Mandelbrot-Set-Exploration-1ca8ad8589b68032b35ae5d910e49f89)
   * [Fractals and Recursive](https://spangle-clutch-0a2.notion.site/Fractals-and-Recursive-1ca8ad8589b680c4949ec5a97daf6bf0?pvs=74)
+* Jessie - [Pixel Spread](https://jessiezhai-itp.cargo.site/noc-week-9)
