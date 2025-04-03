@@ -12,4 +12,6 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Jack B. Du - [Fractals](https://jackbdu.com/nature-of-code-experiments/#experiment-06-fractals)
 * Sai - [Quark Qaleen](https://itp-tracker.notion.site/Week-09-1c7d7eb4971b8038b9a9fbb4eb6135d6?pvs=4)
 * Jinyuan - [Ripple](https://www.notion.so/Assignment-7-Ripple-1c9f52c2cf6b8080a1a3cc84283b00b6?pvs=4)
-* Bairui SU - [Mandelbrot Set Exploration ](https://spangle-clutch-0a2.notion.site/Mandelbrot-Set-Exploration-1ca8ad8589b68032b35ae5d910e49f89)
+* Bairui SU
+  * [Mandelbrot Set Exploration](https://spangle-clutch-0a2.notion.site/Mandelbrot-Set-Exploration-1ca8ad8589b68032b35ae5d910e49f89)
+  * [Fractals and Recursive](https://spangle-clutch-0a2.notion.site/Fractals-and-Recursive-1ca8ad8589b680c4949ec5a97daf6bf0?pvs=74)
