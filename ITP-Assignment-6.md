@@ -17,3 +17,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
   * [Fractals and Recursive](https://spangle-clutch-0a2.notion.site/Fractals-and-Recursive-1ca8ad8589b680c4949ec5a97daf6bf0?pvs=74)
 * Jessie - [Pixel Spread](https://jessiezhai-itp.cargo.site/noc-week-9)
 * DJ - [Game of Life](https://fl4me.notion.site/Game-of-Life-1ca5f3e6c8b88051b350fb6378b4178c?pvs=4)
+* Amy Liu - [Lightning](https://meowing-chef-843.notion.site/Recursive-Networks-1cafc717e3aa80e5b39bd1a1b0694ecb)
