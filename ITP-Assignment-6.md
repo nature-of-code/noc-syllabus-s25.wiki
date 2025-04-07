@@ -18,4 +18,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Jessie - [Pixel Spread](https://jessiezhai-itp.cargo.site/noc-week-9)
 * DJ - [Game of Life](https://fl4me.notion.site/Game-of-Life-1ca5f3e6c8b88051b350fb6378b4178c?pvs=4)
 * Amy Liu - [Lightning](https://meowing-chef-843.notion.site/Recursive-Networks-1cafc717e3aa80e5b39bd1a1b0694ecb)
-* Seun Elemo -[Nigerian Ankara Print](https://fluff-saturnalia-4b2.notion.site/Week-6-Fractals-and-Cellular-Automata-1ce6783215b28009ad35e340bd5dd95d?pvs=4)
+* Seun Elemo - [Nigerian Ankara Print](https://fluff-saturnalia-4b2.notion.site/Week-6-Fractals-and-Cellular-Automata-1ce6783215b28009ad35e340bd5dd95d?pvs=4)
