@@ -20,4 +20,4 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 * Yifan - 
 * Jack - 
 * Luna -
-* Chloe -
+
