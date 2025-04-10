@@ -6,7 +6,7 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 
 ### April 10
 * Jinyuan - [Cymatics](https://www.notion.so/Final-Proposal-Cymatics-1d0f52c2cf6b80d2af7cef72afd9a304?pvs=4)
-* Sai -
+* Sai - [On Data Affluence](https://www.figma.com/design/4Z5YMfYxQEIBUaibM7MNDF/ITP-Finals?node-id=80-2)
 * Bairui -
 * Ege - 
 * Jessie - 
