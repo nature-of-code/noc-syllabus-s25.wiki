@@ -10,11 +10,11 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 * Bairui - [Let’s draw a infinite landscape!](https://spangle-clutch-0a2.notion.site/Let-s-draw-a-infinite-landscape-painting-1d18ad8589b6800584e2dee223bd65c5?pvs=73)
 * Ege - 
 * Jessie - [Water Mirror](https://jessiezhai-itp.cargo.site/noc-week-final)
-* Cory - 
 * Shun - 
 
 ### April 17
 * DJ - 
+* Cory - 
 * Seun - 
 * Chloe - 
 * Yifan - 
