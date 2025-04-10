@@ -10,6 +10,7 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 * Bairui - [Let’s draw a infinite landscape!](https://spangle-clutch-0a2.notion.site/Let-s-draw-a-infinite-landscape-painting-1d18ad8589b6800584e2dee223bd65c5?pvs=73)
 * Ege - [The Nature of Type](https://cloudy-pet-4f7.notion.site/Final-Project-Proposal-The-Nature-of-Type-1d123ea51758805f88f7c103e88eaee7?pvs=4)
 * Jessie - [Water Mirror](https://jessiezhai-itp.cargo.site/noc-week-final)
+* Jack - 
 
 ### April 17
 * DJ - 
@@ -18,6 +19,5 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 * Seun - 
 * Chloe - 
 * Yifan - 
-* Jack - 
 * Luna -
 
