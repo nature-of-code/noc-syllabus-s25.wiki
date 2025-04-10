@@ -11,6 +11,7 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 * Ege - [The Nature of Type](https://cloudy-pet-4f7.notion.site/Final-Project-Proposal-The-Nature-of-Type-1d123ea51758805f88f7c103e88eaee7?pvs=4)
 * Jessie - [Water Mirror](https://jessiezhai-itp.cargo.site/noc-week-final)
 * Jack - 
+* Amy - [office Space] (https://www.notion.so/offSpace-1abfc717e3aa80838569c6dba85c2265)
 
 ### April 17
 * DJ - 
