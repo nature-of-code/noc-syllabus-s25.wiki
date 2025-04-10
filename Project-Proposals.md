@@ -5,7 +5,7 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 * Name - [Project Title](project url)
 
 ### April 10
-* Jinyuan -
+* Jinyuan - [Cymatics](https://www.notion.so/Final-Proposal-Cymatics-1d0f52c2cf6b80d2af7cef72afd9a304?pvs=4)
 * Sai -
 * Bairui -
 * Ege - 
