@@ -9,7 +9,7 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 * Sai - [On Data Affluence](https://www.figma.com/design/4Z5YMfYxQEIBUaibM7MNDF/ITP-Finals?node-id=80-2)
 * Bairui - [Let’s draw a infinite landscape!](https://spangle-clutch-0a2.notion.site/Let-s-draw-a-infinite-landscape-painting-1d18ad8589b6800584e2dee223bd65c5?pvs=73)
 * Ege - 
-* Jessie - 
+* Jessie - [Water Mirror](https://jessiezhai-itp.cargo.site/noc-week-final)
 * Cory - 
 * Shun - 
 
