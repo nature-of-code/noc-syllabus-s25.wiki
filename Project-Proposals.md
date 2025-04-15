@@ -18,7 +18,7 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 * Shun - 
 * Cory - 
 * Seun - 
-* Chloe - 
+* Chloe - [Generative Typography](https://boundless-ixora-7a2.notion.site/Final-Generative-Typography-1d67791134c58064a3b2e1c59ae0e3a9?pvs=4)
 * Yifan - 
 * Luna -
 
