@@ -19,6 +19,6 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 * Cory - 
 * Seun - 
 * Chloe - [Generative Typography](https://boundless-ixora-7a2.notion.site/Final-Generative-Typography-1d67791134c58064a3b2e1c59ae0e3a9?pvs=4)
-* Yifan - 
+* Yifan - [Tangle](https://jet-silver-e86.notion.site/NOC-Final-Ideation-Tangle-1d645850b51e801caef7d05a0f567d21?pvs=4)
 * Luna - [GatherYourPlants](https://lunachen-itp-nyu.notion.site/Final-GatherYourPlants-Multi-people-interactive-nature-1cf71a8a396f80c8a5f6e227464f56ae)
 
