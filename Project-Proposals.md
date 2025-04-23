@@ -16,7 +16,7 @@ Here are the **[Final Project proposal guidelines](https://github.com/nature-of-
 ### April 17
 * DJ - [EVOLVING CAPTCHA](https://docs.google.com/presentation/d/1KJIw8cI6BWWDe8KaXqYtdbMuTIfJzYqtkX2eaLcCiVA/edit?usp=sharing)
 * Shun - 
-* Cory - 
+* Cory - [SERA - Synthetic Evolutionary Responsive Agent (for AI Vtuber)](https://corylinyu.notion.site/SERA-Synthetic-Evolutionary-Responsive-Agent-for-AI-Vtuber-1dde9388c38f8026a3eed8c9ebd85872?pvs=4)
 * Seun - [Ankra Gen Proposal](https://fluff-saturnalia-4b2.notion.site/7-Final-Project-1d86783215b280b98293e71eb17e936d?pvs=4)
 * Chloe - [Generative Typography](https://boundless-ixora-7a2.notion.site/Final-Generative-Typography-1d67791134c58064a3b2e1c59ae0e3a9?pvs=4)
 * Yifan - [Tangle](https://jet-silver-e86.notion.site/NOC-Final-Ideation-Tangle-1d645850b51e801caef7d05a0f567d21?pvs=4)
