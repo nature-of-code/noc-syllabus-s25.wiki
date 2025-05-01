@@ -6,7 +6,7 @@ Final project presentations are Thursday, May 1st, during regular class time. Pr
 
 * 12:10: Welcome! 👋
 * Chloe - 
-* Seun - 
+* Seun - [Ankara Prints ](https://fluff-saturnalia-4b2.notion.site/7-Final-Project-1d86783215b280b98293e71eb17e936d?pvs=4)
 * Yifan - 
 * Sai - 
 * Jinyuan - 
