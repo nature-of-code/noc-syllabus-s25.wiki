@@ -13,9 +13,10 @@ Final project presentations are Thursday, May 1st, during regular class time. Pr
 * Jinyuan - [Morphiq](https://www.notion.so/Jinyuan-s-Final-Project-Morphiq-1e5f52c2cf6b80eeaecfea7d193f8241?pvs=4)
 * Jack - 
 * BREAK
-* Jessie - 
 * DJ - 
 * Luna - [FluffyBuddy](https://lunachen-itp-nyu.notion.site/Final-Environment-interactive-game-through-Eyetracking-and-Brainwaves-1d071a8a396f801ea068ed7b40144c4d)
 * Shun - 
 * Bairui - 
 * Ege - 
+* Jessie - 
+
