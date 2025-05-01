@@ -5,7 +5,7 @@ Final project presentations are Thursday, May 1st, during regular class time. Pr
 ### Schedule and Documentation Links:
 
 * 12:10: Welcome! 👋
-* Cory - 
+* Cory - [SERA - Synthetic Evolutionary Responsive Agent (for AI Vtuber)](https://corylinyu.notion.site/SERA-Synthetic-Evolutionary-Responsive-Agent-for-AI-Vtuber-1dde9388c38f8026a3eed8c9ebd85872?pvs=4)
 * Chloe - 
 * Seun - [Ankara Prints ](https://fluff-saturnalia-4b2.notion.site/7-Final-Project-1d86783215b280b98293e71eb17e936d?pvs=4)
 * Yifan - [Tangle](https://jet-silver-e86.notion.site/NOC-Final-1d645850b51e801caef7d05a0f567d21?pvs=4)
