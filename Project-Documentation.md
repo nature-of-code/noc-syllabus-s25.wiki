@@ -15,7 +15,7 @@ Final project presentations are Thursday, May 1st, during regular class time. Pr
 * BREAK
 * DJ - 
 * Luna - [FluffyBuddy](https://lunachen-itp-nyu.notion.site/Final-Environment-interactive-game-through-Eyetracking-and-Brainwaves-1d071a8a396f801ea068ed7b40144c4d)
-* Shun - 
+* Shun - [Cat Worm Utopia](https://shun-itp-blog.notion.site/Final-Cat-Worm-Utopia-1e6f5cf5797a80adba13ea348e2533d7?pvs=4)
 * Bairui - 
 * Ege - 
 * Jessie - 
