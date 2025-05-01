@@ -5,17 +5,17 @@ Final project presentations are Thursday, May 1st, during regular class time. Pr
 ### Schedule and Documentation Links:
 
 * 12:10: Welcome! 👋
+* Cory - 
 * Chloe - 
 * Seun - [Ankara Prints ](https://fluff-saturnalia-4b2.notion.site/7-Final-Project-1d86783215b280b98293e71eb17e936d?pvs=4)
 * Yifan - 
 * Sai - 
 * Jinyuan - 
-* Ege - 
 * Jack - 
 * BREAK
 * Jessie - 
 * DJ - 
 * Luna - [FluffyBuddy](https://lunachen-itp-nyu.notion.site/Final-Environment-interactive-game-through-Eyetracking-and-Brainwaves-1d071a8a396f801ea068ed7b40144c4d)
 * Shun - 
-* Cory - 
 * Bairui - 
+* Ege - 
