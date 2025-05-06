@@ -9,7 +9,7 @@ Final project presentations are Thursday, May 1st, during regular class time. Pr
 * Chloe - 
 * Seun - [Ankara Prints ](https://fluff-saturnalia-4b2.notion.site/7-Final-Project-1d86783215b280b98293e71eb17e936d?pvs=4)
 * Yifan - [Tangle](https://jet-silver-e86.notion.site/NOC-Final-1d645850b51e801caef7d05a0f567d21?pvs=4)
-* Sai - 
+* Sai - [Internet Affluence](https://itp-tracker.notion.site/Week-15-1ebd7eb4971b80848607ca7ea3ca1047?pvs=4)
 * Jinyuan - [Morphiq](https://www.notion.so/Jinyuan-s-Final-Project-Morphiq-1e5f52c2cf6b80eeaecfea7d193f8241?pvs=4)
 * Jack - 
 * BREAK
