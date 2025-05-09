@@ -18,5 +18,5 @@ Final project presentations are Thursday, May 1st, during regular class time. Pr
 * Shun - [Cat Worm Utopia](https://shun-itp-blog.notion.site/Final-Cat-Worm-Utopia-1e6f5cf5797a80adba13ea348e2533d7?pvs=4)
 * Bairui - 
 * Ege - 
-* Jessie - 
+* Jessie - [Water Deflect](https://jessiezhai-itp.cargo.site/noc-week-final)
 
