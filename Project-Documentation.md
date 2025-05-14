@@ -11,7 +11,6 @@ Final project presentations are Thursday, May 1st, during regular class time. Pr
 * Yifan - [Tangle](https://jet-silver-e86.notion.site/NOC-Final-1d645850b51e801caef7d05a0f567d21?pvs=4)
 * Sai - [Internet Affluence](https://itp-tracker.notion.site/Week-15-1ebd7eb4971b80848607ca7ea3ca1047?pvs=4)
 * Jinyuan - [Morphiq](https://www.notion.so/Jinyuan-s-Final-Project-Morphiq-1e5f52c2cf6b80eeaecfea7d193f8241?pvs=4)
-* Jack - 
 * BREAK
 * DJ - [EVOLVING PORTRAIT](https://docs.google.com/presentation/d/1KJIw8cI6BWWDe8KaXqYtdbMuTIfJzYqtkX2eaLcCiVA/edit?usp=drivesdk)
 * Luna - [FluffyBuddy](https://lunachen-itp-nyu.notion.site/Final-Environment-interactive-game-through-Eyetracking-and-Brainwaves-1d071a8a396f801ea068ed7b40144c4d)
