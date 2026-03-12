@@ -17,6 +17,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * DJ - [Asteroid & Boids 2.0](https://fl4me.notion.site/Simulation-1b55f3e6c8b880d9a21cec501850bca4?pvs=4)
 * Bairui - [Infinite Landscape](https://spangle-clutch-0a2.notion.site/Infinite-Landscape-1b58ad8589b68076834dc9ba8dfeaab2)
 * Amy - [Weather Simulator](https://meowing-chef-843.notion.site/Window-1b5fc717e3aa80e19c6dd6f1ec211193)
+* Minhao - [2D Star System](https://www.notion.so/3046f9c73d0b8068b0d5e54213fff16d?source=copy_link)
 
 
 
